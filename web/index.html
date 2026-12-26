@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1220"><title>Wazuh SIEM Monitor</title>
+<link rel="manifest" href="/static/manifest.webmanifest">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar"><div><div class="brand">◈ WAZUH <span>SIEM MONITOR</span></div><div class="sub">Central endpoint security overview</div></div><div class="live"><i></i> LIVE · refreshes every 15s</div></header>
+<main>
+<section class="welcome"><div><p class="eyebrow">SECURITY OPERATIONS</p><h1>Monitoring overview</h1><p class="muted">Live inventory and alerts from your Wazuh server.</p></div><button id="refresh">↻ Refresh now</button></section>
+<div id="error" class="error hidden"></div>
+<section class="stats">
+ <article class="stat"><div class="statlabel">TOTAL ENDPOINTS</div><strong id="total">—</strong><small>Registered agents</small></article>
+ <article class="stat"><div class="statlabel">ACTIVE</div><strong class="green" id="active">—</strong><small>Connected to manager</small></article>
+ <article class="stat"><div class="statlabel">DISCONNECTED</div><strong class="amber" id="disconnected">—</strong><small>Not currently connected</small></article>
+ <article class="stat"><div class="statlabel">RECENT ALERTS</div><strong id="alertCount">—</strong><small>Latest indexed alerts</small></article>
+</section>
+<section class="panel"><div class="panelhead"><div><h2>Endpoint inventory</h2><p>Wazuh agents registered with this manager</p></div><input id="agentSearch" placeholder="Search computers…" aria-label="Search computers"></div>
+<div class="tablewrap"><table><thead><tr><th>AGENT</th><th>IP ADDRESS</th><th>OPERATING SYSTEM</th><th>STATUS</th><th>LAST KEEPALIVE</th></tr></thead><tbody id="agents"><tr><td colspan="5" class="empty">Loading agents…</td></tr></tbody></table></div>
+<div class="foot" id="agentFoot">Waiting for Wazuh API…</div></section>
+<section class="panel"><div class="panelhead"><div><h2>Recent security alerts</h2><p>Newest alerts from the Wazuh Indexer</p></div><span class="tag">ALERT FEED</span></div>
+<div id="alerts" class="alerts"><div class="empty">Loading alerts…</div></div><div class="foot" id="updated">Not yet updated</div></section>
+<footer>Wazuh SIEM Monitor · Data is supplied by your Wazuh deployment. This dashboard is read-only.</footer>
+</main><script src="/static/app.js"></script>
+</body></html>

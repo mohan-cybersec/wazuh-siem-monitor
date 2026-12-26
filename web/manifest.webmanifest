@@ -1,0 +1,9 @@
+{
+  "name": "Wazuh SIEM Monitor",
+  "short_name": "Wazuh SIEM",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": []
+}
