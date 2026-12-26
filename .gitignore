@@ -1,0 +1,21 @@
+# Environment secrets
+.env
+.env.*
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Android Studio
+.idea/
+.gradle/
+build/
+local.properties
+*.jks
+*.keystore
+
+# System files
+.DS_Store
+Thumbs.db
