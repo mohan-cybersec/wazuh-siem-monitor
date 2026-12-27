@@ -1,21 +1,25 @@
-# Environment secrets
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables
 .env
 .env.*
+!.env.example
 
-# Python
-venv/
-.venv/
-__pycache__/
-*.pyc
+# VS Code
+.vscode/
 
-# Android Studio
-.idea/
+# Android
 .gradle/
 build/
 local.properties
-*.jks
-*.keystore
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
